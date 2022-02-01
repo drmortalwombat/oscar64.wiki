@@ -1,7 +1,7 @@
 # #pragma charmap(char, code [,count])
 
-* char - 'source' ASCII code
-* code - 'destination' ASCII code
+* char - 'source' character code (e.g. ASCII, PETSCII or screen)
+* code - 'destination' character code
 * count - optional range of source characters to remap (calculated from 'char')
 
 The character map for string and char constants can be changed with a pragma to match a custom character set or PETSCII.
