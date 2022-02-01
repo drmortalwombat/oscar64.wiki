@@ -1,1 +1,5 @@
-Welcome to the oscar64 wiki!
+Welcome to the Oscar64 wiki!
+
+[[Built in functions to use in #define]]
+[[FAQ]]
+
